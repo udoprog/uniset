@@ -34,8 +34,8 @@
 //!
 //! [issue #1]: https://github.com/udoprog/unicycle/issues/1
 //! [hibitset]: https://docs.rs/hibitset
-//! [local]: https://docs.rs/uniset/latest/uniset/struct.BitSet.html
-//! [atomic]: https://docs.rs/uniset/latest/uniset/struct.AtomicBitSet.html
+//! [local]: BitSet
+//! [atomic]: AtomicBitSet
 
 #![deny(missing_docs)]
 #![allow(clippy::identity_op)]
