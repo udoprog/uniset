@@ -946,9 +946,8 @@ impl Default for AtomicBitSet {
 
 /// A single layer of bits.
 ///
-/// This is carefully constructed to be structurally equivalent to
-/// [AtomicLayer].
-/// So that coercing between the two is sound.
+/// This is carefully constructed to be structurally equivalent to its atomic
+/// counterpart, so that coercing between the two is sound.
 #[repr(C)]
 pub struct Layer {
     /// Bits.

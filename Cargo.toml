@@ -7,7 +7,6 @@ rust-version = "1.84"
 description = "A hierarchical, growable bit set with support for in-place atomic operations."
 documentation = "https://docs.rs/uniset"
 readme = "README.md"
-homepage = "https://github.com/udoprog/uniset"
 repository = "https://github.com/udoprog/uniset"
 license = "MIT OR Apache-2.0"
 keywords = ["bitset", "containers"]

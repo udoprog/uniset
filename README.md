@@ -37,5 +37,5 @@ assert!(set.is_empty());
 
 [issue #1]: https://github.com/udoprog/unicycle/issues/1
 [hibitset]: https://docs.rs/hibitset
-[local]: https://docs.rs/uniset/0.3.0/uniset/struct.BitSet.html
-[atomic]: https://docs.rs/uniset/0.3.0/uniset/struct.AtomicBitSet.html
+[local]: https://docs.rs/uniset/latest/uniset/struct.BitSet.html
+[atomic]: https://docs.rs/uniset/latest/uniset/struct.AtomicBitSet.html
