@@ -12,17 +12,28 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  RUSTFLAGS: -D warnings
+  RUSTDOCFLAGS: -D warnings
+
 jobs:
   msrv:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
     - uses: dtolnay/rust-toolchain@1.84
+    - run: cargo build --lib --all-features
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v7
+    - uses: dtolnay/rust-toolchain@stable
     - run: cargo build --lib
-    - run: cargo build --all-features --lib
-    - run: cargo build --no-default-features --features alloc --lib
+    - run: cargo build --lib --all-features
+    - run: cargo build --lib --no-default-features --features alloc
+    - run: cargo build --lib --no-default-features --features std,alloc
     - run: cargo build --lib --no-default-features
-    - run: cargo build --lib --no-default-features --features std
 
   test:
     runs-on: ubuntu-latest
@@ -39,7 +50,7 @@ jobs:
     - uses: dtolnay/rust-toolchain@stable
       with:
         components: clippy
-    - run: cargo clippy --workspace --all-features --all-targets -- -D warnings
+    - run: cargo clippy --workspace --all-features --all-targets
 
   rustfmt:
     runs-on: ubuntu-latest
