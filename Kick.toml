@@ -1,0 +1,2 @@
+[lint.ci-feature-combos]
+required_features = ["alloc"]

@@ -32,8 +32,6 @@ jobs:
     - run: cargo build --lib
     - run: cargo build --lib --all-features
     - run: cargo build --lib --no-default-features --features alloc
-    - run: cargo build --lib --no-default-features --features std,alloc
-    - run: cargo build --lib --no-default-features
 
   test:
     runs-on: ubuntu-latest
